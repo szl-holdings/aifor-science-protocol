@@ -19,6 +19,10 @@ Versioned pre-declared protocol package for AI-for-Science validation experiment
 
 **Status:** v0.1.0-draft — accounting rule and MRD frozen; queue snapshot spec pending collaborator contribution.
 
+## Scope and data boundary
+
+The excerpt does not state a non-clinical scope, restrictions on patient data or PHI, or a synthetic-only data policy. These properties are UNKNOWN. The excerpt describes a versioned, pre-declared protocol package for AI-for-Science validation experiments.
+
 ## What this is
 
 A pre-declared, versioned experimental protocol that separates:
@@ -106,6 +110,13 @@ This is a two-party collaboration. The package freezes when both parties agree o
 ## Relation to the estate
 
 Part of the [SZL Holdings](https://github.com/szl-holdings) GitHub estate; models, datasets and Spaces are published under the [SZLHOLDINGS](https://huggingface.co/SZLHOLDINGS) Hugging Face org.
+
+## What this is NOT
+
+- It is not a final release; the stated status is `v0.1.0-draft`.
+- It does not yet include a completed queue snapshot spec; `PROTOCOL.md` §4 is pending collaborator contribution.
+- Schema validation is not protocol compliance; passing `protocol.schema.json` is not the same as following the protocol.
+- The excerpt does not report experimental results, validated outcomes, or information-gain results.
 
 ## License
 
